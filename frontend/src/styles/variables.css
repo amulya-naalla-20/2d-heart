@@ -1,0 +1,127 @@
+:root {
+  /* Base Colors - Dark Theme */
+  --color-background: #0A0A0A;
+  --color-surface: #1A1A1A;
+  --color-surface-light: #252525;
+  --color-border: #333333;
+
+  /* Text Colors */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B0B0B0;
+  --color-text-tertiary: #808080;
+
+  /* Brand Colors */
+  --color-electric-blue: #00FF88;
+  --color-neon-purple: #A855F7;
+  --color-white: #FFFFFF;
+
+  /* Risk Level Colors - Green/Orange/Red */
+  --color-risk-low-start: #00FF88;
+  --color-risk-low-end: #00CC66;
+  --color-risk-moderate-start: #FF9500;
+  --color-risk-moderate-end: #FF6B00;
+  --color-risk-high-start: #FF3838;
+  --color-risk-high-end: #CC0000;
+
+  /* Grayscale */
+  --color-gray-100: #F5F7FA;
+  --color-gray-200: #E1E8ED;
+  --color-gray-300: #8899A6;
+  --color-gray-400: #657786;
+
+  /* Status Colors */
+  --color-success: #17BF63;
+  --color-warning: #FF9800;
+  --color-error: #FF3838;
+
+  /* Typography */
+  --font-primary: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  /* 12px */
+  --text-sm: 0.875rem;
+  /* 14px */
+  --text-base: 1rem;
+  /* 16px */
+  --text-lg: 1.125rem;
+  /* 18px */
+  --text-xl: 1.25rem;
+  /* 20px */
+  --text-2xl: 1.5rem;
+  /* 24px */
+  --text-3xl: 2rem;
+  /* 32px */
+  --text-4xl: 3rem;
+  /* 48px */
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  /* 4px */
+  --spacing-sm: 0.5rem;
+  /* 8px */
+  --spacing-md: 1rem;
+  /* 16px */
+  --spacing-lg: 1.5rem;
+  /* 24px */
+  --spacing-xl: 2rem;
+  /* 32px */
+  --spacing-2xl: 3rem;
+  /* 48px */
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 300ms ease-in-out;
+  --transition-slow: 500ms ease-in-out;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-dropdown: 1000;
+  --z-sticky: 1100;
+  --z-modal: 1200;
+  --z-tooltip: 1300;
+}
+
+/* Dark theme (default) */
+body {
+  --bg-primary: var(--color-deep-blue);
+  --bg-secondary: #0F1F35;
+  --bg-tertiary: #1A2F47;
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --bg-hover: rgba(255, 255, 255, 0.1);
+
+  --text-primary: var(--color-white);
+  --text-secondary: var(--color-gray-300);
+  --text-tertiary: var(--color-gray-400);
+
+  --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Light theme */
+body.light-theme {
+  --bg-primary: var(--color-white);
+  --bg-secondary: var(--color-gray-100);
+  --bg-tertiary: var(--color-gray-200);
+  --bg-card: var(--color-white);
+  --bg-hover: var(--color-gray-100);
+
+  --text-primary: var(--color-deep-blue);
+  --text-secondary: var(--color-gray-400);
+  --text-tertiary: var(--color-gray-300);
+
+  --border-color: var(--color-gray-200);
+}

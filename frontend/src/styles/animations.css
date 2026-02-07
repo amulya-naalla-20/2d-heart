@@ -1,0 +1,183 @@
+/* Heart - No pulse, just glow */
+.heart-glow-low {
+    filter: drop-shadow(0 0 25px rgba(0, 255, 136, 0.4));
+}
+
+.heart-glow-moderate {
+    filter: drop-shadow(0 0 25px rgba(255, 149, 0, 0.4));
+}
+
+.heart-glow-high {
+    filter: drop-shadow(0 0 30px rgba(255, 56, 56, 0.5));
+}
+
+/* Arrow Animations - Pulsing/Fading Effect */
+@keyframes arrowPulse {
+    0% {
+        opacity: 0.3;
+        transform: scale(0.95);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+
+    100% {
+        opacity: 0.3;
+        transform: scale(0.95);
+    }
+}
+
+/* Apply animations to arrows */
+.arrow-down svg {
+    animation: arrowPulse 1.2s ease-in-out infinite;
+}
+
+.arrow-up svg {
+    animation: arrowPulse 1.2s ease-in-out infinite;
+}
+
+/* Gradient Pulse for Overlays */
+@keyframes gradientPulse {
+
+    0%,
+    100% {
+        opacity: 0.3;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide In from Left */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide In from Right */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Number Count Up Effect */
+@keyframes numberCountUp {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Glow Effect */
+@keyframes glow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 5px currentColor;
+    }
+
+    50% {
+        box-shadow: 0 0 20px currentColor;
+    }
+}
+
+/* Shimmer Effect for Loading */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/* Utility Classes for Animations */
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.5s ease-out;
+}
+
+.animate-slide-in-right {
+    animation: slideInRight 0.5s ease-out;
+}
+
+.heart-pulse-low {
+    animation: heartPulseLow 2s ease-in-out infinite;
+}
+
+.heart-pulse-moderate {
+    animation: heartPulseModerate 1.5s ease-in-out infinite;
+}
+
+.heart-pulse-high {
+    animation: heartPulseHigh 1s ease-in-out infinite;
+}
+
+.arrow-down {
+    animation: arrowDown 2s ease-in-out infinite;
+}
+
+.arrow-up {
+    animation: arrowUp 1.5s ease-in-out infinite;
+}
+
+.arrow-horizontal {
+    animation: arrowHorizontal 2s ease-in-out infinite;
+}
+
+/* Smooth Transitions */
+.transition-all {
+    transition: all var(--transition-base);
+}
+
+.transition-fast {
+    transition: all var(--transition-fast);
+}
+
+.transition-slow {
+    transition: all var(--transition-slow);
+}
+
+/* Risk Transition Classes */
+.risk-transition {
+    transition: all 1.5s ease-in-out;
+}
